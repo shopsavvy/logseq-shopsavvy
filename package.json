@@ -1,0 +1,33 @@
+{
+  "name": "logseq-shopsavvy",
+  "version": "1.0.0",
+  "description": "ShopSavvy product price comparison plugin for Logseq",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "keywords": [
+    "logseq",
+    "logseq-plugin",
+    "shopsavvy",
+    "price-comparison",
+    "shopping"
+  ],
+  "author": "Monolith Technologies, Inc.",
+  "license": "MIT",
+  "dependencies": {
+    "@logseq/libs": "^0.0.15",
+    "@shopsavvy/sdk": "^1.1.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  },
+  "logseq": {
+    "id": "shopsavvy",
+    "title": "ShopSavvy",
+    "description": "Product price comparison and tracking inside Logseq",
+    "icon": "./icon.png",
+    "main": "dist/index.js"
+  }
+}

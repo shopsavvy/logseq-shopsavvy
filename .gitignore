@@ -1,0 +1,5 @@
+node_modules/
+dist/
+*.js
+!test.sh
+.DS_Store
